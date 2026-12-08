@@ -18,3 +18,8 @@ Copie servant aux PR vers la liste d'origine (Unsaid : #208, fusionnée). Pas de
 - Modifier un fichier d'un autre dépôt de Zelo sans toucher à son dossier principal (garde d'isolation) : télécharger par
   `gh api repos/<dépôt>/contents/<chemin>`, éditer dans `$CLAUDE_JOB_DIR/tmp`, puis un seul commit par l'API Git
   (blobs → tree avec `base_tree` → commit → `PATCH refs/heads/main` avec `force: false`).
+- Branche de PR « absente » de `origin/master` : la liste d'origine fusionne en squash, donc regarder
+  `gh pr list -R xyNNN/awesome-chrome --state all --author zelo29` puis `upstream/master`, pas l'ascendance. Verdicts
+  rendus : `docs/branches-triees.md`.
+- Une nouvelle branche de PR part de `upstream/master` : `origin/master` porte des fichiers propres à la copie
+  (`CLAUDE.md`, `docs/`) qui partiraient dans la PR.
