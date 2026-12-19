@@ -13,6 +13,8 @@ Copie servant aux PR vers la liste d'origine (Unsaid : #208, fusionnée). Pas de
 
 ## Méthodes qui marchent
 
+- Avant de proposer à une liste : lire son `CONTRIBUTING.md` (jivoi/awesome-osint interdit les PR d'agents) et ses
+  dernières fusions (`gh pr list -R <dépôt> --state merged`). Suivi des listes d'Unsaid : `RELEVE-2026-12.md`.
 - Lister ses soumissions ouvertes : `gh search prs --author zelo29 --state open` et `gh search issues --author zelo29 --state open`,
   puis `gh pr diff <n> -R <dépôt>` | `grep utm_`.
 - Modifier un fichier d'un autre dépôt de Zelo sans toucher à son dossier principal (garde d'isolation) : télécharger par
